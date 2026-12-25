@@ -79,6 +79,8 @@ High-level performance tracking featuring **Total Revenue ($574.98K)**, **MoM Gr
 Deep dive into profitability and payment behavior featuring **Profit Margin (34.68%)**, **Refund Rate (25%)**, **Total Cost ($375.58K)**, net profit by category, paid amount distribution by payment method, top 5 products by net profit & profit margin %, and profit vs. cost across sub-categories.
 ![Products and Payments Analysis Dashboard](Dashboard/02_Dashboard.png)
 
+> **📌 Note / Assumption:** The **Net Profit** metric displayed in this dashboard is calculated as `Net Revenue - Product Cost` and effectively represents **Gross Profit**, as shipping expenses, operating expenses (OpEx), and refund adjustments are excluded from the calculation due to dataset limitations.
+
 ---
 
 ## 💡 Key Business Insights
