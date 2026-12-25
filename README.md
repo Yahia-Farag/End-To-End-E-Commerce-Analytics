@@ -2,7 +2,7 @@
 
 An end-to-end data analytics solution covering **relational database design**, **SQL Server implementation**, **analytical SQL queries & views**, **Galaxy/Star Schema data modeling (V2)**, **DAX calculations**, and an **interactive 2-page Power BI dashboard**.
 
-🔗 [View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMjcxMDliZjgtNjJkZC00ZGJhLWFjNDMtZDg1MTRiMTEzZTNlIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
+## 🔗 [View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMjcxMDliZjgtNjJkZC00ZGJhLWFjNDMtZDg1MTRiMTEzZTNlIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
 
 ---
 
